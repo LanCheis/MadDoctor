@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Controller_Gun04
+  m_Controller: {fileID: 9100000, guid: 11aa20940801f1d48a39d02effd71c01, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: a6438d0106e4f7d46954b8099d08c377, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 1b094662ba21080429284290797a598c, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 07932097e42580e40bcc0b398c874490, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 195e11a0d3e073f4bb0b45108fe99257, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 072040f25151c9a4f8159ab65a060e5a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: debbbf991915d044589a52ec0513f637, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 9442b91abf3ea514c85bc5ab056bb9e8, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: a69b4e667db4ff44ba68002ecc2662c4, type: 2}

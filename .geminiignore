@@ -1,0 +1,21 @@
+# Bỏ qua các thư mục chứa cache và file hệ thống của Unity
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+MemoryCaptures/
+Packages/
+ProjectSettings/
+
+# Bỏ qua các file cấu hình và metadata không chứa logic code C#
+*.meta
+*.unity
+*.prefab
+*.mat
+*.anim
+*.controller
+*.asset
+*.png
+*.jpg
